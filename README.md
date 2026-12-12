@@ -22,7 +22,7 @@ RexMusic (v1.0.22 offline audiophile Android player with 48 kHz PCM DSP & per-de
       <b><a href="https://github.com/shuban2007/rexmusic">RexMusic</a></b> <code>v1.0.22</code> · <sub>Mobile & Audio</sub><br />
       Offline-first audiophile Android music player engineered for wired IEMs, USB-C DACs, and local lossless libraries.<br /><br />
       <code>Kotlin</code> <code>Jetpack Compose</code> <code>Android 8–15</code> <code>48 kHz PCM DSP</code><br />
-      <a href="https://rexmusic.antideploy.app"><b>Live Demo</b></a> · <a href="https://github.com/shuban2007/rexmusic">Source Code</a>
+      <a href="https://rexmusic.antideploy.app"><b>Live Site</b></a> · <a href="https://github.com/shuban2007/rexmusic">Source Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://astra-frontend-beryl.vercel.app"><img src="https://raw.githubusercontent.com/shuban2007/Astra./main/ASTRA%20LOGO.png" alt="Astra logo" width="44" height="44" /></a><br />
